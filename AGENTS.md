@@ -6,7 +6,7 @@ Instructions for coding agents working in this repository.
 
 `ai-agent-tools` is a public, bilingual awesome list of tools, APIs, MCP servers, SDKs and frameworks for AI agents, maintained by fluyeporlaweb. The main artifacts are `README.md` (English) and `README.es.md` (Spanish). They must stay in sync.
 
-The maintainer is Pablo ([@fluyeporlaweb](https://x.com/fluyeporlaweb)). The project is MIT licensed. The sponsor page is https://fluyeporlaweb.com/patrocina.
+The maintainer is Pablo ([@fluyeporlaweb](https://x.com/fluyeporlaweb)). The project is MIT licensed. The sponsor page is https://fluyeporlaweb.com/#colaboraciones.
 
 This is not a monorepo of tools we invent on every commit. The directory `tools/` is reserved for tools that fluyeporlaweb itself builds and publishes. Most contributions are new or updated list entries.
 
