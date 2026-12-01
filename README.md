@@ -1,6 +1,6 @@
 <p align="center"><img src=".github/assets/logo.png" width="128" alt="ai-agent-tools logo"></p>
 
-# Agent Tools
+# AI Agent Tools
 
 **A curated directory of open-source AI agent tools** for marketing and technical growth teams: **agent frameworks**, **coding agents and CLIs**, **MCP servers and clients**, browser automation and sandboxes, memory and RAG, observability, and **prospecting and SEO workflows**. Built and maintained by [fluyeporlaweb](https://fluyeporlaweb.com?src=github). Every link is checked; entries are chosen, not dumped.
 
@@ -11,6 +11,8 @@ English · [Español](README.es.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Links checked weekly](https://img.shields.io/badge/links-checked%20weekly-blue.svg)](.github/workflows/link-check.yml)
+
+ai-agent-tools is a curated, link-checked directory of 302 AI agent tools, APIs and MCP servers (most of them open source) in 16 categories (agent frameworks and SDKs, coding agents, MCP servers and clients, browser automation, memory and RAG, observability, LLM gateways, marketing/SEO/prospecting), in English and Spanish. Maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools.
 
 ## Contents
 
@@ -32,6 +34,7 @@ English · [Español](README.es.md)
 - [Agent skills and tool marketplaces](#agent-skills-and-tool-marketplaces) (13)
 - [Marketing, SEO and prospecting](#marketing-seo-and-prospecting) (10)
 - [Built by fluyeporlaweb](#built-by-fluyeporlaweb) (2)
+- [FAQ](#faq)
 - [Seen in our videos](#seen-in-our-videos)
 - [Sponsors](#sponsors)
 - [More from fluyeporlaweb](#more-from-fluyeporlaweb)
@@ -405,6 +408,28 @@ APIs and platforms that agent workflows use to find leads, enrich accounts and r
 - [prospectforge](https://github.com/fluyeporlaweb/prospectforge) - Open-source B2B lead pipeline: discover contacts, qualify them against your ICP and draft outreach. Dry-run by default. Never sends email.
 - [Apify — fluyeporlaweb actors](https://fluyeporlaweb.com/go/apify-fluyeporlaweb/?p=github-readme) - Open actors we publish on Apify (jobs, RSS, BOE, public tenders) that an agent can run through the Apify API or MCP. *(affiliate)*
 
+## FAQ
+
+### What are the best open-source frameworks to build an AI agent?
+
+LangGraph, CrewAI, LlamaIndex and the OpenAI Agents SDK are good starting points: LangGraph for stateful orchestration, CrewAI for multi-agent crews, LlamaIndex for data-heavy RAG and the OpenAI Agents SDK for tools, handoffs and tracing. All four are in the Agent frameworks and SDKs section.
+
+### What is MCP (Model Context Protocol) and where can I find MCP servers?
+
+MCP is an open standard that lets AI apps talk to tools, data sources and services through a common interface. See Protocols and standards for the spec, MCP servers for ready-made integrations and MCP clients and hosts for apps that can connect to them; the official modelcontextprotocol organisation in Related lists holds the spec, SDKs, registry and inspector.
+
+### Which tools let an agent use a browser or run code safely?
+
+Playwright, Browser Use and Browserbase cover browser automation, while E2B, Daytona and Vercel Sandbox run generated code in isolated environments. They all live in Browser, computer use and sandboxes.
+
+### Which AI agent tools are useful for marketing, SEO and prospecting?
+
+Clay, Apollo.io, Hunter and Instantly cover prospecting and outreach, Ahrefs, Screaming Frog and AlsoAsked cover SEO, and prospectforge is an open-source B2B lead pipeline from the Built by fluyeporlaweb section.
+
+### How are entries chosen and how do I suggest a tool?
+
+Entries are curated, one line each, and links are checked weekly. Read CONTRIBUTING.md and open a pull request; affiliate links are marked as affiliate in the list.
+
 ## Seen in our videos
 
 We review unusual websites, GitHub repos and web apps in short videos. The write-ups and links live on [fluyeporlaweb.com](https://fluyeporlaweb.com?src=github). Follow along on [X](https://x.com/fluyeporlaweb) and [Telegram](https://t.me/fluyeporlaweb).
@@ -418,8 +443,12 @@ This project is free and open source. Brands that want to appear here or collabo
 ## More from fluyeporlaweb
 
 - [awesome-design-stack](https://github.com/fluyeporlaweb/awesome-design-stack) — curated web design resources, in English and Spanish.
+- [awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles) — curated useful free websites that run in the browser, in Spanish.
 - [prospectforge](https://github.com/fluyeporlaweb/prospectforge) — open-source B2B lead pipeline. Dry-run by default. Never sends email.
+- [GitHub repos reviewed by Fluye](https://fluyeporlaweb.com/repos/?src=github) — GitHub repositories reviewed on fluyeporlaweb.
 - Website: [fluyeporlaweb.com](https://fluyeporlaweb.com?src=github)
+
+fluyeporlaweb builds open-source marketing tools, AEO and organic distribution for AI brands and tools. Collaborations: fluyeporlaweb@gmail.com.
 
 ## Related lists
 
