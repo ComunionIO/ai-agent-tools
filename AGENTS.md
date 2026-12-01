@@ -6,7 +6,7 @@ Instructions for coding agents working in this repository.
 
 `ai-agent-tools` is a public, bilingual awesome list of tools, APIs, MCP servers, SDKs and frameworks for AI agents, maintained by fluyeporlaweb. The main artifacts are `README.md` (English) and `README.es.md` (Spanish). They must stay in sync.
 
-The maintainer is Pablo ([@fluyeporlaweb](https://x.com/fluyeporlaweb)). The project is MIT licensed. The sponsor page is https://fluyeporlaweb.com/patrocina.
+The maintainer is Pablo ([@fluyeporlaweb](https://x.com/fluyeporlaweb)). The project is MIT licensed. Collaborations: fluyeporlaweb@gmail.com (https://fluyeporlaweb.com/#colaboraciones).
 
 This is not a monorepo of tools we invent on every commit. The directory `tools/` is reserved for tools that fluyeporlaweb itself builds and publishes. Most contributions are new or updated list entries.
 
@@ -31,10 +31,11 @@ This is not a monorepo of tools we invent on every commit. The directory `tools/
 
 1. Add or edit the line in both `README.md` and `README.es.md`, in the same category, using the format `- [Name](url) - Description.`
 2. Update the category count in the Contents / Índice of both files.
-3. Do not invent facts. One sentence, no superlatives, no prices, no internal strategy.
-4. Do not add your own affiliate query parameters. Existing affiliate entries use `https://fluyeporlaweb.com/go/<slug>/?p=github-readme` and are marked *affiliate* / *afiliado*.
-5. Do not copy blocks from other awesome lists. Select, deduplicate and write our own descriptions.
-6. Verify the URL (it should respond) before opening a pull request.
+3. Keep the FAQ, the Contents / Índice counts and the counts in `llms.txt` in sync whenever entries change.
+4. Do not invent facts. One sentence, no superlatives, no prices, no internal strategy.
+5. Do not add your own affiliate query parameters. Existing affiliate entries use `https://fluyeporlaweb.com/go/<slug>/?p=github-readme` and are marked *affiliate* / *afiliado*.
+6. Do not copy blocks from other awesome lists. Select, deduplicate and write our own descriptions.
+7. Verify the URL (it should respond) before opening a pull request.
 
 ## Adding a tool that we build
 

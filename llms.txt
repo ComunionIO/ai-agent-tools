@@ -1,16 +1,44 @@
-# Agent Tools
+# AI Agent Tools
 
-> A curated directory of open-source AI agent tools for marketing and growth teams, in English and Spanish, maintained by fluyeporlaweb (Fluye Labs).
+> A curated, link-checked directory of 302 AI agent tools, APIs and MCP servers (most of them open source) in 16 categories, in English and Spanish, maintained by fluyeporlaweb.
 
-Maintainer: fluyeporlaweb (https://x.com/fluyeporlaweb).
+Maintainer: fluyeporlaweb (https://x.com/fluyeporlaweb), which builds open-source marketing tools, AEO and organic distribution for AI brands and tools. Collaborations: fluyeporlaweb@gmail.com.
 License: MIT (https://github.com/fluyeporlaweb/ai-agent-tools/blob/main/LICENSE).
 Repository: https://github.com/fluyeporlaweb/ai-agent-tools
-Sponsor: https://fluyeporlaweb.com/patrocina?src=github
-Email: colab@fluyeporlaweb.com
+Sponsor: https://fluyeporlaweb.com/?src=github#colaboraciones
+Email: fluyeporlaweb@gmail.com
 
 ## What this is
 
 An awesome list, not a monorepo of every tool we build. Entries are curated (one line, one working link): agent frameworks, coding agents, MCP servers and clients, browser automation and sandboxes, memory and RAG, observability, and prospecting / SEO tools. Some links are affiliates (marked in the README); see https://fluyeporlaweb.com/legal/afiliacion/?src=github. Links are re-checked weekly.
+
+## Categories
+
+- Protocols and standards (8): https://github.com/fluyeporlaweb/ai-agent-tools#protocols-and-standards
+- Agent frameworks and SDKs (34): https://github.com/fluyeporlaweb/ai-agent-tools#agent-frameworks-and-sdks
+- Coding agents and IDEs (28): https://github.com/fluyeporlaweb/ai-agent-tools#coding-agents-and-ides
+- MCP SDKs, registry and tooling (18): https://github.com/fluyeporlaweb/ai-agent-tools#mcp-sdks-registry-and-tooling
+- MCP servers (38): https://github.com/fluyeporlaweb/ai-agent-tools#mcp-servers
+- MCP clients and hosts (12): https://github.com/fluyeporlaweb/ai-agent-tools#mcp-clients-and-hosts
+- Browser, computer use and sandboxes (24): https://github.com/fluyeporlaweb/ai-agent-tools#browser-computer-use-and-sandboxes
+- Data, scraping and search APIs (14): https://github.com/fluyeporlaweb/ai-agent-tools#data-scraping-and-search-apis
+- Memory, RAG and vector stores (19): https://github.com/fluyeporlaweb/ai-agent-tools#memory-rag-and-vector-stores
+- Observability, evals and tracing (16): https://github.com/fluyeporlaweb/ai-agent-tools#observability-evals-and-tracing
+- LLM APIs, routers and runtimes (27): https://github.com/fluyeporlaweb/ai-agent-tools#llm-apis-routers-and-runtimes
+- Workflow and orchestration (14): https://github.com/fluyeporlaweb/ai-agent-tools#workflow-and-orchestration
+- Voice, speech and realtime (15): https://github.com/fluyeporlaweb/ai-agent-tools#voice-speech-and-realtime
+- Guardrails and safety (12): https://github.com/fluyeporlaweb/ai-agent-tools#guardrails-and-safety
+- Agent skills and tool marketplaces (13): https://github.com/fluyeporlaweb/ai-agent-tools#agent-skills-and-tool-marketplaces
+- Marketing, SEO and prospecting (10): https://github.com/fluyeporlaweb/ai-agent-tools#marketing-seo-and-prospecting
+- Built by fluyeporlaweb (2): https://github.com/fluyeporlaweb/ai-agent-tools#built-by-fluyeporlaweb
+
+## FAQ
+
+- What are the best open-source frameworks to build an AI agent? LangGraph, CrewAI, LlamaIndex and the OpenAI Agents SDK.
+- What is MCP and where can I find MCP servers? MCP is an open standard for connecting AI apps to tools and data; see the Protocols and standards, MCP servers and MCP clients sections, and the official modelcontextprotocol organisation.
+- Which tools let an agent use a browser or run code safely? Playwright, Browser Use and Browserbase for browsers; E2B, Daytona and Vercel Sandbox for code.
+- Which AI agent tools are useful for marketing, SEO and prospecting? Clay, Apollo.io, Hunter and Instantly for prospecting; Ahrefs, Screaming Frog and AlsoAsked for SEO; prospectforge for a B2B lead pipeline.
+- How are entries chosen and how do I suggest a tool? Curated, one line each, links checked weekly; read CONTRIBUTING.md and open a pull request, affiliate links are marked.
 
 ## Built by fluyeporlaweb
 
@@ -24,6 +52,7 @@ Short reviews of unusual websites, GitHub repos and web apps: https://fluyeporla
 ## Also from fluyeporlaweb
 
 - awesome-design-stack: https://github.com/fluyeporlaweb/awesome-design-stack
+- awesome-webs-utiles: https://github.com/fluyeporlaweb/awesome-webs-utiles
 - prospectforge: https://github.com/fluyeporlaweb/prospectforge
 
 ## Docs
@@ -38,4 +67,4 @@ Short reviews of unusual websites, GitHub repos and web apps: https://fluyeporla
 - Website: https://fluyeporlaweb.com?src=github
 - X: https://x.com/fluyeporlaweb
 - Telegram: https://t.me/fluyeporlaweb
-- Email: colab@fluyeporlaweb.com
+- Email: fluyeporlaweb@gmail.com

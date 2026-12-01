@@ -1,6 +1,6 @@
 <p align="center"><img src=".github/assets/logo.png" width="128" alt="ai-agent-tools logo"></p>
 
-# Agent Tools
+# AI Agent Tools
 
 **Un directorio curado de herramientas open source para agentes de IA**, pensado para equipos de marketing y crecimiento técnico: **frameworks de agentes**, **agentes de código y CLIs**, **servidores y clientes MCP**, automatización de navegador y sandboxes, memoria y RAG, observabilidad, y **flujos de prospección y SEO**. Lo construye y mantiene [fluyeporlaweb](https://fluyeporlaweb.com?src=github). Cada enlace se comprueba; las entradas se eligen, no se vierten a lo loco.
 
@@ -10,6 +10,8 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Enlaces comprobados cada semana](https://img.shields.io/badge/links-checked%20weekly-blue.svg)](.github/workflows/link-check.yml)
+
+ai-agent-tools es un directorio curado y con enlaces comprobados de 302 herramientas, APIs y servidores MCP para agentes de IA (la mayoría open source) en 16 categorías (frameworks y SDKs de agentes, agentes de código, servidores y clientes MCP, automatización de navegador, memoria y RAG, observabilidad, pasarelas de LLM, marketing/SEO/prospección), en inglés y en español. Lo mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA.
 
 ## Índice
 
@@ -31,6 +33,7 @@
 - [Skills de agentes y marketplaces de tools](#skills-de-agentes-y-marketplaces-de-tools) (13)
 - [Marketing, SEO y prospección](#marketing-seo-y-prospección) (10)
 - [Hecho por fluyeporlaweb](#hecho-por-fluyeporlaweb) (2)
+- [Preguntas frecuentes](#preguntas-frecuentes)
 - [Visto en nuestros vídeos](#visto-en-nuestros-vídeos)
 - [Patrocinadores](#patrocinadores)
 - [Más de fluyeporlaweb](#más-de-fluyeporlaweb)
@@ -404,21 +407,47 @@ APIs y plataformas que los flujos de agentes usan para encontrar leads, enriquec
 - [prospectforge](https://github.com/fluyeporlaweb/prospectforge) - Pipeline open source de leads B2B: descubre contactos, los cualifica contra tu ICP y redacta el primer mensaje. Por defecto va en dry-run y nunca envía correos.
 - [Apify — fluyeporlaweb actors](https://fluyeporlaweb.com/go/apify-fluyeporlaweb/?p=github-readme) - Actors abiertos que publicamos en Apify (empleo, RSS, BOE, licitaciones) que un agente puede ejecutar vía API o MCP de Apify. *(afiliado)*
 
+## Preguntas frecuentes
+
+### ¿Cuáles son los mejores frameworks open source para construir un agente de IA?
+
+LangGraph, CrewAI, LlamaIndex y el OpenAI Agents SDK son buenos puntos de partida: LangGraph para orquestación con estado, CrewAI para equipos multiagente, LlamaIndex para RAG con muchos datos y el OpenAI Agents SDK para herramientas, traspasos y trazas. Los cuatro están en la sección de Frameworks y SDKs de agentes.
+
+### ¿Qué es MCP (Model Context Protocol) y dónde encuentro servidores MCP?
+
+MCP es un estándar abierto que permite a las apps de IA hablar con herramientas, fuentes de datos y servicios mediante una interfaz común. Mira Protocolos y estándares para la especificación, Servidores MCP para integraciones listas y Clientes y hosts MCP para apps que se conectan; la organización oficial modelcontextprotocol en Listas relacionadas reúne la especificación, los SDKs, el registro y el inspector.
+
+### ¿Qué herramientas permiten a un agente usar un navegador o ejecutar código de forma segura?
+
+Playwright, Browser Use y Browserbase cubren la automatización de navegador, mientras que E2B, Daytona y Vercel Sandbox ejecutan código generado en entornos aislados. Están todas en Navegador, computer use y sandboxes.
+
+### ¿Qué herramientas para agentes de IA son útiles para marketing, SEO y prospección?
+
+Clay, Apollo.io, Hunter e Instantly cubren prospección y contacto, Ahrefs, Screaming Frog y AlsoAsked cubren SEO, y prospectforge es un pipeline open source de leads B2B de la sección Hecho por fluyeporlaweb.
+
+### ¿Cómo se eligen las entradas y cómo propongo una herramienta?
+
+Las entradas se curan, una línea por herramienta, y los enlaces se comprueban cada semana. Lee CONTRIBUTING.md y abre un pull request; los enlaces de afiliado van marcados como afiliado en la lista.
+
 ## Visto en nuestros vídeos
 
 Hacemos reviews en vídeo de webs poco conocidas, repos de GitHub y web apps. Los artículos y los enlaces están en [fluyeporlaweb.com](https://fluyeporlaweb.com?src=github). Síguenos en [X](https://x.com/fluyeporlaweb) y en [Telegram](https://t.me/fluyeporlaweb).
 
 ## Patrocinadores
 
-Este proyecto es gratuito y de código abierto. Las marcas que quieran aparecer aquí o colaborar pueden escribir a [colab@fluyeporlaweb.com](mailto:colab@fluyeporlaweb.com) o visitar [fluyeporlaweb.com/patrocina](https://fluyeporlaweb.com/patrocina?src=github).
+Este proyecto es gratuito y de código abierto. Las marcas que quieran aparecer aquí o colaborar pueden escribir a [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com) o visitar [fluyeporlaweb.com/#colaboraciones](https://fluyeporlaweb.com/?src=github#colaboraciones).
 
-**[Tu marca aquí](https://fluyeporlaweb.com/patrocina?src=github)**
+**[Tu marca aquí](https://fluyeporlaweb.com/?src=github#colaboraciones)**
 
 ## Más de fluyeporlaweb
 
 - [awesome-design-stack](https://github.com/fluyeporlaweb/awesome-design-stack) — recursos de diseño web curados, en inglés y en español.
+- [awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles) — webs gratuitas y útiles seleccionadas que funcionan en el navegador, en español.
 - [prospectforge](https://github.com/fluyeporlaweb/prospectforge) — pipeline open source de prospección B2B. Dry-run por defecto. Nunca envía correo.
+- [Repos de GitHub revisados por Fluye](https://fluyeporlaweb.com/repos/?src=github) — repositorios de GitHub reseñados en fluyeporlaweb.
 - Web: [fluyeporlaweb.com](https://fluyeporlaweb.com?src=github)
+
+fluyeporlaweb construye herramientas de marketing open source, AEO y distribución orgánica para marcas y herramientas de IA. Colaboraciones: fluyeporlaweb@gmail.com.
 
 ## Listas relacionadas
 
@@ -447,4 +476,4 @@ Si trabajas en este repo con un agente de código, indícale [AGENTS.md](AGENTS.
 - Web: [fluyeporlaweb.com](https://fluyeporlaweb.com?src=github)
 - X: [@fluyeporlaweb](https://x.com/fluyeporlaweb)
 - Telegram: [t.me/fluyeporlaweb](https://t.me/fluyeporlaweb)
-- Correo: [colab@fluyeporlaweb.com](mailto:colab@fluyeporlaweb.com)
+- Correo: [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com)
