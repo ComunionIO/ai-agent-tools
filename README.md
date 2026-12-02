@@ -12,7 +12,7 @@ English · [Español](README.es.md)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Links checked weekly](https://img.shields.io/badge/links-checked%20weekly-blue.svg)](.github/workflows/link-check.yml)
 
-ai-agent-tools is a curated, link-checked directory of 302 open source AI agents, agent skills, MCP servers and tools in 16 categories, for Claude Code, Cursor, Windsurf and any MCP client. English and Spanish, links checked weekly. Maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools. Want your tool featured? Read the [sponsor policy](SPONSORED_PARTNERS.md).
+ai-agent-tools is a curated, link-checked directory of 303 open source AI agents, agent skills, MCP servers and tools in 16 categories, for Claude Code, Cursor, Windsurf and any MCP client. English and Spanish, links checked weekly. Maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools. Want your tool featured? Read the [sponsor policy](SPONSORED_PARTNERS.md).
 
 ## Contents
 
@@ -31,7 +31,7 @@ ai-agent-tools is a curated, link-checked directory of 302 open source AI agents
 - [Workflow and orchestration](#workflow-and-orchestration) (14)
 - [Voice, speech and realtime](#voice-speech-and-realtime) (15)
 - [Guardrails and safety](#guardrails-and-safety) (12)
-- [Agent skills and marketplaces](#agent-skills-and-marketplaces) (13)
+- [Agent skills and marketplaces](#agent-skills-and-marketplaces) (14)
 - [Marketing, SEO and prospecting](#marketing-seo-and-prospecting) (10)
 - [Built by fluyeporlaweb](#built-by-fluyeporlaweb) (4)
 - [FAQ](#faq)
@@ -388,6 +388,7 @@ Agent skills are reusable instruction packs, usually a SKILL.md file with option
 - [impeccable](https://github.com/pbakaus/impeccable) - A design vocabulary for coding agents: skills to steer polish and critique, and to catch generic AI-made work before it ships.
 - [hallmark](https://github.com/Nutlope/hallmark) - A design skill that helps Claude Code, Cursor and Codex avoid generic AI-looking interfaces.
 - [claude-seo](https://github.com/AgriciDaniel/claude-seo) - Agent skill for technical SEO and AI-search (GEO/AEO) audits, with sub-skills for schema, citations, agent readiness and reports.
+- [openaeo](https://github.com/wespreadjam/openaeo) - Free MIT agent skill that audits whether ChatGPT, Claude, Gemini, Perplexity, Copilot and Google AI recommend your product, then returns a ranked fix list. No API keys. Installs in Claude Code; other agents can follow the SKILL.md.
 - [Cloudflare security-audit-skill](https://github.com/cloudflare/security-audit-skill) - Official Cloudflare skill for multi-phase security audits, with independently verified, machine-readable findings.
 - [instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill) - A set of agent skills for running an Instagram account: research, hooks, captions and a more human publishing tone.
 - [last30days-skill](https://github.com/mvanhorn/last30days-skill) - Agent skill that researches a topic across Reddit, X, YouTube, Hacker News, Polymarket and the web, then writes a sourced brief.
