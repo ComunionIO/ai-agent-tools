@@ -1,8 +1,8 @@
 <p align="center"><img src=".github/assets/logo.png" width="128" alt="ai-agent-tools logo"></p>
 
-# AI Agent Tools
+# Herramientas para agentes de IA: agentes de IA open source, skills y servidores MCP
 
-**Un directorio curado de herramientas open source para agentes de IA**, pensado para equipos de marketing y crecimiento técnico: **frameworks de agentes**, **agentes de código y CLIs**, **servidores y clientes MCP**, automatización de navegador y sandboxes, memoria y RAG, observabilidad, y **flujos de prospección y SEO**. Lo construye y mantiene [fluyeporlaweb](https://fluyeporlaweb.com?src=github). Cada enlace se comprueba; las entradas se eligen, no se vierten a lo loco.
+**Un directorio curado de agentes de IA open source, skills para agentes, servidores MCP y herramientas** pensado para equipos técnicos y de crecimiento: **frameworks**, **agentes de código**, **MCP**, automatización de navegador y sandboxes, memoria y RAG, observabilidad, y **prospección y SEO**. Lo construye y mantiene [fluyeporlaweb](https://fluyeporlaweb.com?src=github). Cada enlace se comprueba; las entradas se eligen, no se vierten a lo loco.
 
 [English](README.md) · Español
 
@@ -11,16 +11,16 @@
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Enlaces comprobados cada semana](https://img.shields.io/badge/links-checked%20weekly-blue.svg)](.github/workflows/link-check.yml)
 
-ai-agent-tools es un directorio curado y con enlaces comprobados de 302 herramientas, APIs y servidores MCP para agentes de IA (la mayoría open source) en 16 categorías (frameworks y SDKs de agentes, agentes de código, servidores y clientes MCP, automatización de navegador, memoria y RAG, observabilidad, pasarelas de LLM, marketing/SEO/prospección), en inglés y en español. Lo mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA.
+ai-agent-tools es un directorio curado y con enlaces revisados de **302 agentes de IA open source, skills para agentes, servidores MCP y herramientas** en 16 categorías, para Claude Code, Cursor, Windsurf y cualquier cliente MCP. En inglés y español, enlaces revisados cada semana. Lo mantiene fluyeporlaweb, que construye marketing open source, AEO y distribución orgánica para marcas y herramientas de IA. ¿Quieres que tu herramienta salga aquí? Lee la [política de patrocinio](SPONSORED_PARTNERS.md).
 
 ## Índice
 
 - [Qué es esto](#qué-es-esto)
 - [Protocolos y estándares](#protocolos-y-estándares) (8)
-- [Frameworks y SDKs de agentes](#frameworks-y-sdks-de-agentes) (34)
+- [Agentes de IA open source y frameworks](#agentes-de-ia-open-source-y-frameworks) (34)
 - [Agentes de código e IDEs](#agentes-de-código-e-ides) (28)
 - [SDKs, registro y herramientas MCP](#sdks-registro-y-herramientas-mcp) (18)
-- [Servidores MCP](#servidores-mcp) (38)
+- [Mejores servidores MCP](#mejores-servidores-mcp) (38)
 - [Clientes y hosts MCP](#clientes-y-hosts-mcp) (12)
 - [Navegador, computer use y sandboxes](#navegador-computer-use-y-sandboxes) (24)
 - [APIs de datos, scraping y búsqueda](#apis-de-datos-scraping-y-búsqueda) (14)
@@ -30,13 +30,13 @@ ai-agent-tools es un directorio curado y con enlaces comprobados de 302 herramie
 - [Flujos de trabajo y orquestación](#flujos-de-trabajo-y-orquestación) (14)
 - [Voz, habla y tiempo real](#voz-habla-y-tiempo-real) (15)
 - [Guardrails y seguridad](#guardrails-y-seguridad) (12)
-- [Skills de agentes y marketplaces de tools](#skills-de-agentes-y-marketplaces-de-tools) (13)
+- [Skills para agentes y marketplaces](#skills-para-agentes-y-marketplaces) (13)
 - [Marketing, SEO y prospección](#marketing-seo-y-prospección) (10)
-- [Hecho por fluyeporlaweb](#hecho-por-fluyeporlaweb) (2)
+- [Hecho por fluyeporlaweb](#hecho-por-fluyeporlaweb) (4)
 - [Preguntas frecuentes](#preguntas-frecuentes)
 - [Visto en nuestros vídeos](#visto-en-nuestros-vídeos)
 - [Patrocinadores](#patrocinadores)
-- [Más de fluyeporlaweb](#más-de-fluyeporlaweb)
+- [Familia Fluye](#familia-fluye)
 - [Listas relacionadas](#listas-relacionadas)
 - [Contribuir](#contribuir)
 - [Licencia](#licencia)
@@ -61,7 +61,9 @@ Algunas entradas usan [enlaces de afiliado](https://fluyeporlaweb.com/legal/afil
 - [OpenTelemetry GenAI](https://opentelemetry.io/docs/specs/semconv/gen-ai/) - Convenciones semánticas para trazar aplicaciones de IA generativa y agentes con OpenTelemetry.
 - [Agent Communication Protocol (ACP)](https://agentcommunicationprotocol.dev) - Protocolo abierto que permite a los agentes descubrirse y comunicarse mediante un formato de mensajes compartido (`Open Source`).
 
-## Frameworks y SDKs de agentes
+## Agentes de IA open source y frameworks
+
+Agentes de IA open source y frameworks para construir, ejecutar y orquestar agentes. LangGraph, CrewAI, LlamaIndex y el OpenAI Agents SDK son los puntos de partida habituales.
 
 - [LangChain](https://www.langchain.com) - Framework muy usado para componer apps de LLM, herramientas y agentes en Python y JavaScript.
 - [LangGraph](https://www.langchain.com/langgraph) - Framework de orquestación de bajo nivel para agentes con estado y persistencia, ciclos y supervisión humana.
@@ -150,7 +152,9 @@ Algunas entradas usan [enlaces de afiliado](https://fluyeporlaweb.com/legal/afil
 - [PulseMCP](https://www.pulsemcp.com) - Directorio de servidores y clientes MCP que ayuda a descubrir integraciones y seguir los cambios del ecosistema (`Free`).
 - [Glama MCP](https://glama.ai/mcp) - Catálogo de servidores MCP con reseñas y detalles, útil para comparar las integraciones disponibles (`Free`).
 
-## Servidores MCP
+## Mejores servidores MCP
+
+Los mejores servidores MCP dan a un agente acceso a código, bases de datos, navegadores, búsqueda y herramientas SaaS. Los servidores oficiales de GitHub, Playwright, Cloudflare, Stripe y Notion van primero.
 
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - Servidor MCP oficial de GitHub para repos, issues, pull requests y Actions.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Servidor MCP oficial de Microsoft que permite a los agentes navegar y automatizar páginas con Playwright.
@@ -371,7 +375,9 @@ Algunas entradas usan [enlaces de afiliado](https://fluyeporlaweb.com/legal/afil
 - [PyRIT](https://github.com/Azure/PyRIT) - Kit de herramientas para pruebas de seguridad ofensiva en sistemas de IA generativa con prompts adversarios automatizados (`Open Source`).
 - [LangKit](https://github.com/whylabs/langkit) - Kit de herramientas para supervisar entradas y salidas de LLM con métricas de seguridad, relevancia y calidad (`Open Source`).
 
-## Skills de agentes y marketplaces de tools
+## Skills para agentes y marketplaces
+
+Las skills para agentes son paquetes de instrucciones reutilizables, normalmente un fichero SKILL.md con scripts opcionales, que enseñan a un agente de código una tarea repetible. Esta sección reúne colecciones de skills y los marketplaces donde encontrarlas.
 
 - [anthropics/skills](https://github.com/anthropics/skills) - Agent Skills oficiales de Anthropic: el formato, la documentación y un conjunto de skills de referencia para Claude.
 - [obra/superpowers](https://github.com/obra/superpowers) - Colección de skills muy usada que da a los agentes de código una forma estructurada de planificar y entregar trabajo.
@@ -406,16 +412,30 @@ APIs y plataformas que los flujos de agentes usan para encontrar leads, enriquec
 
 - [prospectforge](https://github.com/fluyeporlaweb/prospectforge) - Pipeline open source de leads B2B: descubre contactos, los cualifica contra tu ICP y redacta el primer mensaje. Por defecto va en dry-run y nunca envía correos.
 - [Apify — fluyeporlaweb actors](https://fluyeporlaweb.com/go/apify-fluyeporlaweb/?p=github-readme) - Actors abiertos que publicamos en Apify (empleo, RSS, BOE, licitaciones) que un agente puede ejecutar vía API o MCP de Apify. *(afiliado)*
+- [mcp-x-intelligence](https://github.com/fluyeporlaweb/mcp-x-intelligence) - Servidor MCP que permite a Claude, Cursor y Windsurf investigar X (Twitter) desde el editor.
+- [seo-aeo-agent-skills](https://github.com/Pautthead/seo-aeo-agent-skills) - Skills de SEO y AEO basadas en evidencia para agentes de código; cada regla de puntuación se remonta a una fuente con fecha.
 
 ## Preguntas frecuentes
 
 ### ¿Cuáles son los mejores frameworks open source para construir un agente de IA?
 
-LangGraph, CrewAI, LlamaIndex y el OpenAI Agents SDK son buenos puntos de partida: LangGraph para orquestación con estado, CrewAI para equipos multiagente, LlamaIndex para RAG con muchos datos y el OpenAI Agents SDK para herramientas, traspasos y trazas. Los cuatro están en la sección de Frameworks y SDKs de agentes.
+LangGraph, CrewAI, LlamaIndex y el OpenAI Agents SDK son buenos puntos de partida: LangGraph para orquestación con estado, CrewAI para equipos multiagente, LlamaIndex para RAG con muchos datos y el OpenAI Agents SDK para herramientas, traspasos y trazas. Los cuatro están en la sección Agentes de IA open source y frameworks.
+
+### ¿Cuáles son los mejores agentes de IA open source?
+
+Para construir tus propios agentes, LangGraph, CrewAI, LlamaIndex y el OpenAI Agents SDK son los puntos de partida open source habituales. Para agentes que ya escriben código, Aider, Cline, OpenCode, OpenHands y Goose son open source. Mira Agentes de IA open source y frameworks y Agentes de código e IDEs.
+
+### ¿Qué son las skills para agentes y dónde encontrarlas?
+
+Las skills para agentes son paquetes de instrucciones reutilizables, normalmente un fichero SKILL.md con scripts opcionales, que enseñan a un agente de código una tarea repetible. Empieza por anthropics/skills para el formato oficial, obra/superpowers para una colección muy usada y vercel-labs/skills para una CLI y un registro. Mira Skills para agentes y marketplaces.
+
+### ¿Cuáles son los mejores servidores MCP?
+
+Los mejores servidores MCP conectan un agente con código, bases de datos, navegadores, búsqueda y herramientas SaaS. GitHub MCP Server cubre repos y pull requests, Playwright MCP controla navegadores, Cloudflare MCP Server gestiona infraestructura, Stripe Agent Toolkit se encarga de pagos, Notion MCP lee y escribe páginas, y Firecrawl MCP rastrea la web. Mira Mejores servidores MCP.
 
 ### ¿Qué es MCP (Model Context Protocol) y dónde encuentro servidores MCP?
 
-MCP es un estándar abierto que permite a las apps de IA hablar con herramientas, fuentes de datos y servicios mediante una interfaz común. Mira Protocolos y estándares para la especificación, Servidores MCP para integraciones listas y Clientes y hosts MCP para apps que se conectan; la organización oficial modelcontextprotocol en Listas relacionadas reúne la especificación, los SDKs, el registro y el inspector.
+MCP (Model Context Protocol) es un estándar abierto que permite a las apps de IA hablar con herramientas, fuentes de datos y servicios mediante una interfaz común. Mira Protocolos y estándares para la especificación, Mejores servidores MCP para integraciones listas y Clientes y hosts MCP para apps que se conectan; la organización oficial modelcontextprotocol en Listas relacionadas reúne la especificación, los SDKs, el registro y el inspector.
 
 ### ¿Qué herramientas permiten a un agente usar un navegador o ejecutar código de forma segura?
 
@@ -435,16 +455,21 @@ Hacemos reviews en vídeo de webs poco conocidas, repos de GitHub y web apps. Lo
 
 ## Patrocinadores
 
-Este proyecto es gratuito y de código abierto. Las marcas que quieran aparecer aquí o colaborar pueden escribir a [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com) o visitar [fluyeporlaweb.com/#colaboraciones](https://fluyeporlaweb.com/?src=github#colaboraciones).
+Este proyecto es gratuito y de código abierto. Los listados patrocinados están abiertos a herramientas de IA, servidores MCP y herramientas para desarrolladores. Van marcados como *Patrocinado*, en su propio bloque y por orden alfabético, nunca mezclados con las entradas editoriales, y nunca cambian el puesto de una entrada. Lee la [política de patrocinio](SPONSORED_PARTNERS.md) completa. Para hablar de un espacio, escribe a [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com) o visita [fluyeporlaweb.com/#colaboraciones](https://fluyeporlaweb.com/?src=github#colaboraciones). Patrocinadores actuales: ninguno todavía.
 
-**[Tu marca aquí](https://fluyeporlaweb.com/?src=github#colaboraciones)**
+## Familia Fluye
 
-## Más de fluyeporlaweb
+ai-agent-tools es la lista principal. Estos proyectos satélite cubren el resto de lo que construimos y curamos.
 
-- [awesome-design-stack](https://github.com/fluyeporlaweb/awesome-design-stack) — recursos de diseño web curados, en inglés y en español.
-- [awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles) — webs gratuitas y útiles seleccionadas que funcionan en el navegador, en español.
-- [prospectforge](https://github.com/fluyeporlaweb/prospectforge) — pipeline open source de prospección B2B. Dry-run por defecto. Nunca envía correo.
-- [Repos de GitHub revisados por Fluye](https://fluyeporlaweb.com/repos/?src=github) — repositorios de GitHub reseñados en fluyeporlaweb.
+| Repo | Qué es | Idioma |
+| --- | --- | --- |
+| [awesome-design-stack](https://github.com/fluyeporlaweb/awesome-design-stack) | Recursos de diseño web curados y herramientas de diseño con IA | EN/ES |
+| [awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles) | Webs gratuitas que funcionan en el navegador | ES |
+| [mcp-x-intelligence](https://github.com/fluyeporlaweb/mcp-x-intelligence) | Servidor MCP para investigar X desde tu editor | EN |
+| [prospectforge](https://github.com/fluyeporlaweb/prospectforge) | Pipeline open source de leads B2B, dry-run por defecto, nunca envía correo | EN |
+| [seo-aeo-agent-skills](https://github.com/Pautthead/seo-aeo-agent-skills) | Skills de SEO y AEO para agentes de código | EN |
+
+- [Repos de GitHub revisados por Fluye](https://fluyeporlaweb.com/repos/?src=github): repositorios de GitHub reseñados en fluyeporlaweb.
 - Web: [fluyeporlaweb.com](https://fluyeporlaweb.com?src=github)
 
 fluyeporlaweb construye herramientas de marketing open source, AEO y distribución orgánica para marcas y herramientas de IA. Colaboraciones: fluyeporlaweb@gmail.com.
