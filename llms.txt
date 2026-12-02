@@ -35,7 +35,7 @@ An awesome list, not a monorepo of every tool we build. Entries are curated (one
 ## FAQ
 
 - What are the best open-source frameworks to build an AI agent? LangGraph, CrewAI, LlamaIndex and the OpenAI Agents SDK.
-- What are the best open source AI agents? LangGraph, CrewAI, LlamaIndex and the OpenAI Agents SDK are the best open source starting points; Claude Code and Cursor are strong coding agents.
+- What are the best open source AI agents? LangGraph, CrewAI, LlamaIndex and the OpenAI Agents SDK to build your own; Aider, Cline, OpenCode, OpenHands and Goose are open source coding agents.
 - What are agent skills and where can I find them? Reusable instruction packs, usually a SKILL.md file with optional scripts; see anthropics/skills, obra/superpowers and vercel-labs/skills in Agent skills and marketplaces.
 - What are the best MCP servers? Servers that connect an agent to code, databases, browsers, search and SaaS tools; GitHub, Playwright, Cloudflare, Stripe, Notion and Firecrawl are good starting points; see Best MCP servers.
 - What is MCP and where can I find MCP servers? MCP is an open standard for connecting AI apps to tools and data; see the Protocols and standards, Best MCP servers and MCP clients sections, and the official modelcontextprotocol organisation.

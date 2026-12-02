@@ -424,7 +424,7 @@ LangGraph, CrewAI, LlamaIndex and the OpenAI Agents SDK are good starting points
 
 ### What are the best open source AI agents?
 
-For most teams, LangGraph, CrewAI, LlamaIndex and the OpenAI Agents SDK are the best open source starting points. Claude Code and Cursor are strong coding agents built on top of these ideas. See Open source AI agents and frameworks and Coding agents and IDEs.
+To build your own agents, LangGraph, CrewAI, LlamaIndex and the OpenAI Agents SDK are the usual open source starting points. For agents that already write code, Aider, Cline, OpenCode, OpenHands and Goose are open source. See Open source AI agents and frameworks and Coding agents and IDEs.
 
 ### What are agent skills and where can I find them?
 
@@ -465,7 +465,7 @@ ai-agent-tools is the main list. These satellite projects cover the rest of what
 | Repo | What it is | Language |
 | --- | --- | --- |
 | [awesome-design-stack](https://github.com/fluyeporlaweb/awesome-design-stack) | Curated web design resources and AI design tools | EN/ES |
-| [awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles) | Free websites that run in the browser | ES, EN coming |
+| [awesome-webs-utiles](https://github.com/fluyeporlaweb/awesome-webs-utiles) | Free websites that run in the browser | ES |
 | [mcp-x-intelligence](https://github.com/fluyeporlaweb/mcp-x-intelligence) | MCP server to research X from your editor | EN |
 | [prospectforge](https://github.com/fluyeporlaweb/prospectforge) | Open-source B2B lead pipeline, dry-run by default, never sends email | EN |
 | [seo-aeo-agent-skills](https://github.com/Pautthead/seo-aeo-agent-skills) | SEO and AEO skills for coding agents | EN |
