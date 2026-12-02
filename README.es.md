@@ -455,7 +455,7 @@ Hacemos reviews en vídeo de webs poco conocidas, repos de GitHub y web apps. Lo
 
 ## Patrocinadores
 
-Este proyecto es gratuito y de código abierto. Los listados patrocinados están abiertos a herramientas de IA, servidores MCP y herramientas para desarrolladores. Van marcados como *Patrocinado*, en su propio bloque y por orden alfabético, nunca mezclados con las entradas editoriales, y nunca cambian el puesto de una entrada. Lee la [política de patrocinio](SPONSORED_PARTNERS.md) completa. Para hablar de un espacio, escribe a [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com) o visita [fluyeporlaweb.com/#colaboraciones](https://fluyeporlaweb.com/?src=github#colaboraciones). Patrocinadores actuales: ninguno todavía.
+Este proyecto es gratuito y de código abierto. Los listados patrocinados están abiertos a herramientas de IA, servidores MCP y herramientas para desarrolladores. Van marcados como *Sponsored* (patrocinado), en su propio bloque y por orden alfabético, nunca mezclados con las entradas editoriales, y nunca cambian el puesto de una entrada. Lee la [política de patrocinio](SPONSORED_PARTNERS.md) completa. Para hablar de un espacio, escribe a [fluyeporlaweb@gmail.com](mailto:fluyeporlaweb@gmail.com) o visita [fluyeporlaweb.com/#colaboraciones](https://fluyeporlaweb.com/?src=github#colaboraciones). Patrocinadores actuales: ninguno todavía.
 
 ## Familia Fluye
 
