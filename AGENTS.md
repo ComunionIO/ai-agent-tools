@@ -19,6 +19,7 @@ This is not a monorepo of tools we invent on every commit. The directory `tools/
 ├── AGENTS.md            # this file
 ├── CONTRIBUTING.md      # contribution rules, EN + ES
 ├── SECURITY.md          # vulnerability reporting
+├── SPONSORED_PARTNERS.md  # public sponsor policy (EN + ES), no prices
 ├── llms.txt             # short project summary for LLMs
 ├── tools/               # tools built by fluyeporlaweb (optional)
 │   ├── README.md
@@ -36,6 +37,8 @@ This is not a monorepo of tools we invent on every commit. The directory `tools/
 5. Do not add your own affiliate query parameters. Existing affiliate entries use `https://fluyeporlaweb.com/go/<slug>/?p=github-readme` and are marked *affiliate* / *afiliado*.
 6. Do not copy blocks from other awesome lists. Select, deduplicate and write our own descriptions.
 7. Verify the URL (it should respond) before opening a pull request.
+8. The three SEO headings (`Open source AI agents and frameworks`, `Best MCP servers`, `Agent skills and marketplaces`) and their Spanish equivalents are deliberate: do not rename them or their anchors without updating `README.md`, `README.es.md` and `llms.txt` together.
+9. Sponsored entries, if any, go in their own block under Sponsors, labelled Sponsored and in alphabetical order; never mix them into the editorial categories.
 
 ## Adding a tool that we build
 
