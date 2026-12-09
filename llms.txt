@@ -1,6 +1,6 @@
 # AI Agent Tools: open source AI agents, agent skills and MCP servers
 
-> ai-agent-tools is a curated, link-checked directory of 303 open source AI agents, agent skills, MCP servers and tools in 16 categories, for Claude Code, Cursor, Windsurf and any MCP client. English and Spanish, links checked weekly. Maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools.
+> ai-agent-tools is a curated, link-checked directory of 304 open source AI agents, agent skills, MCP servers and tools in 16 categories, for Claude Code, Cursor, Windsurf and any MCP client. English and Spanish, links checked weekly. Maintained by fluyeporlaweb, which builds open-source marketing, AEO and organic distribution for AI brands and tools.
 
 Maintainer: fluyeporlaweb (https://x.com/fluyeporlaweb), which builds open-source marketing tools, AEO and organic distribution for AI brands and tools. Collaborations: fluyeporlaweb@gmail.com.
 License: MIT (https://github.com/fluyeporlaweb/ai-agent-tools/blob/main/LICENSE).
@@ -18,7 +18,7 @@ An awesome list, not a monorepo of every tool we build. Entries are curated (one
 - Open source AI agents and frameworks (34): https://github.com/fluyeporlaweb/ai-agent-tools#open-source-ai-agents-and-frameworks
 - Coding agents and IDEs (28): https://github.com/fluyeporlaweb/ai-agent-tools#coding-agents-and-ides
 - MCP SDKs, registry and tooling (18): https://github.com/fluyeporlaweb/ai-agent-tools#mcp-sdks-registry-and-tooling
-- Best MCP servers (38): https://github.com/fluyeporlaweb/ai-agent-tools#best-mcp-servers
+- Best MCP servers (39): https://github.com/fluyeporlaweb/ai-agent-tools#best-mcp-servers
 - MCP clients and hosts (12): https://github.com/fluyeporlaweb/ai-agent-tools#mcp-clients-and-hosts
 - Browser, computer use and sandboxes (24): https://github.com/fluyeporlaweb/ai-agent-tools#browser-computer-use-and-sandboxes
 - Data, scraping and search APIs (14): https://github.com/fluyeporlaweb/ai-agent-tools#data-scraping-and-search-apis
