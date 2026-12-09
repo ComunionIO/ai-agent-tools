@@ -24,7 +24,7 @@ ai-agent-tools is a curated, link-checked directory of 304 open source AI agents
 - [Best MCP servers](#best-mcp-servers) (39)
 - [MCP clients and hosts](#mcp-clients-and-hosts) (12)
 - [Browser, computer use and sandboxes](#browser-computer-use-and-sandboxes) (24)
-- [Data, scraping and search APIs](#data-scraping-and-search-apis) (14)
+- [Data, scraping and search APIs](#data-scraping-and-search-apis) (15)
 - [Memory, RAG and vector stores](#memory-rag-and-vector-stores) (19)
 - [Observability, evals and tracing](#observability-evals-and-tracing) (16)
 - [LLM APIs, routers and runtimes](#llm-apis-routers-and-runtimes) (27)
@@ -267,6 +267,7 @@ Search, scraping and data APIs that give agents fresh information from the web: 
 - [Brave Search API](https://brave.com/search/api/) - Search API that provides web and news results for agents and applications that need fresh context (`Freemium`).
 - [Oxylabs](https://oxylabs.io) - Data collection API with proxies and parsers for scraped pages that need to stay reliable (`Freemium`).
 - [Parallel](https://parallel.ai) - Search and extraction API that turns web pages into structured input for LLM workflows (`Freemium`).
+- [Google Shopping Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/google-shopping-research-mcp) - Google Shopping product offers and seller prices for price comparison briefs, as a local MCP server powered by OpenAny, The B2A Gateway (https://openany.si) (`Open Source`).
 
 ## Memory, RAG and vector stores
 
