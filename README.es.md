@@ -23,7 +23,7 @@ ai-agent-tools es un directorio curado y con enlaces revisados de **304 agentes 
 - [Mejores servidores MCP](#mejores-servidores-mcp) (39)
 - [Clientes y hosts MCP](#clientes-y-hosts-mcp) (12)
 - [Navegador, computer use y sandboxes](#navegador-computer-use-y-sandboxes) (24)
-- [APIs de datos, scraping y búsqueda](#apis-de-datos-scraping-y-búsqueda) (14)
+- [APIs de datos, scraping y búsqueda](#apis-de-datos-scraping-y-búsqueda) (15)
 - [Memoria, RAG y bases vectoriales](#memoria-rag-y-bases-vectoriales) (19)
 - [Observabilidad, evals y trazas](#observabilidad-evals-y-trazas) (16)
 - [APIs de LLM, routers y runtimes](#apis-de-llm-routers-y-runtimes) (27)
@@ -266,6 +266,7 @@ APIs de búsqueda, scraping y datos que dan a los agentes información actualiza
 - [Brave Search API](https://brave.com/search/api/) - API de búsqueda que ofrece resultados web y de noticias para agentes y aplicaciones que necesitan contexto actualizado (`Freemium`).
 - [Oxylabs](https://oxylabs.io) - API de recopilación de datos con proxies y analizadores para páginas extraídas que deben mantenerse fiables (`Freemium`).
 - [Parallel](https://parallel.ai) - API de búsqueda y extracción que convierte páginas web en datos estructurados para flujos con LLM (`Freemium`).
+- [Google Shopping Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/google-shopping-research-mcp) - Ofertas de producto y precios de vendedores de Google Shopping para informes de comparación de precios, como servidor MCP local powered by OpenAny, The B2A Gateway (https://openany.si) (`Open Source`).
 
 ## Memoria, RAG y bases vectoriales
 
