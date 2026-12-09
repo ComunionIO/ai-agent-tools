@@ -42,6 +42,21 @@ An awesome list, not a monorepo of every tool we build. Entries are curated (one
 - Which tools let an agent use a browser or run code safely? Playwright, Browser Use and Browserbase for browsers; E2B, Daytona and Vercel Sandbox for code.
 - Which AI agent tools are useful for marketing, SEO and prospecting? Clay, Apollo.io, Hunter and Instantly for prospecting; Ahrefs, Screaming Frog and AlsoAsked for SEO; prospectforge for a B2B lead pipeline.
 - How are entries chosen and how do I suggest a tool? Curated, one line each, links checked weekly; read CONTRIBUTING.md and open a pull request, affiliate links are marked.
+- How do I add an MCP server to Claude Code or Cursor? Claude Code: `claude mcp add <name> -- <command>` (or `--transport http` for remote servers), then `/mcp`. Cursor: add it to `.cursor/mcp.json` (project) or `~/.cursor/mcp.json` (global) and enable it in Settings > MCP.
+
+
+## Featured tools
+
+- Model Context Protocol: https://modelcontextprotocol.io
+- LangGraph: https://www.langchain.com/langgraph
+- Claude Code: https://code.claude.com/docs/en/overview
+- GitHub MCP Server: https://github.com/github/github-mcp-server
+- Playwright MCP: https://github.com/microsoft/playwright-mcp
+- Browser Use: https://github.com/browser-use/browser-use
+- Langfuse: https://langfuse.com
+- n8n: https://n8n.io
+- anthropics/skills: https://github.com/anthropics/skills
+- Apify (affiliate): https://fluyeporlaweb.com/go/apify/?p=github-readme
 
 ## Built by fluyeporlaweb
 

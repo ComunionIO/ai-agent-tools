@@ -52,6 +52,8 @@ Algunas entradas usan [enlaces de afiliado](https://fluyeporlaweb.com/legal/afil
 
 ## Protocolos y estándares
 
+Los protocolos abiertos en los que se apoyan los agentes de IA: el Model Context Protocol (MCP) para conectar apps con herramientas y datos, Agent Skills para instrucciones reutilizables, A2A y ACP para la comunicación entre agentes, AG-UI para interfaces de agentes y llms.txt para que los modelos de lenguaje lean bien una web.
+
 - [Model Context Protocol](https://modelcontextprotocol.io) - Estándar abierto para que las apps de IA hablen con herramientas, fuentes de datos y servicios a través de una interfaz común.
 - [MCP specification](https://github.com/modelcontextprotocol/modelcontextprotocol) - Especificación oficial del protocolo MCP y su documentación, mantenida por el grupo directivo del proyecto.
 - [Agent Skills](https://agentskills.io) - Formato abierto para empaquetar instrucciones y scripts reutilizables que los agentes de código cargan en un repositorio.
@@ -102,6 +104,8 @@ Agentes de IA open source y frameworks para construir, ejecutar y orquestar agen
 
 ## Agentes de código e IDEs
 
+Agentes de código e IDEs con IA que leen tu repo, editan ficheros y ejecutan comandos, como Claude Code, Cursor, GitHub Copilot y Windsurf. La mayoría pueden conectarse a servidores MCP y cargar skills para agentes.
+
 - [Claude Code](https://code.claude.com/docs/en/overview) - Agente de código de Anthropic pensado para terminal, con soporte MCP, skills y workflows conscientes del repo.
 - [Cursor](https://cursor.com) - Editor de código nativo de IA con modo agente, contexto del repo, soporte MCP y ediciones en línea.
 - [GitHub Copilot](https://github.com/features/copilot) - Asistente y agente de código de GitHub, disponible en VS Code, Visual Studio, la CLI y github.com.
@@ -132,6 +136,8 @@ Agentes de IA open source y frameworks para construir, ejecutar y orquestar agen
 - [Plandex](https://github.com/plandex-ai/plandex) - Agente de programación que planifica cambios en varios archivos y los aplica con pasos revisables en la terminal (`Open Source`).
 
 ## SDKs, registro y herramientas MCP
+
+SDKs y herramientas para construir, probar y publicar servidores MCP: los SDKs oficiales de TypeScript, Python, Go y Java, el registro de MCP e inspectores para depurar servidores.
 
 - [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) - SDK oficial en TypeScript para construir servidores y clientes MCP.
 - [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) - SDK oficial en Python para construir servidores y clientes MCP.
@@ -198,6 +204,8 @@ Los mejores servidores MCP dan a un agente acceso a código, bases de datos, nav
 
 ## Clientes y hosts MCP
 
+Apps que se conectan a servidores MCP y dejan que un modelo use sus herramientas, desde Claude Desktop y VS Code hasta interfaces de chat open source como LibreChat y Open WebUI.
+
 - [Claude Desktop](https://claude.ai/download) - App de escritorio de Anthropic, uno de los primeros hosts MCP, con soporte de servidores locales y remotos.
 - [VS Code](https://code.visualstudio.com/docs/copilot/chat/mcp-servers) - Host MCP de Visual Studio Code, usado por GitHub Copilot y otros agentes de chat.
 - [LibreChat](https://www.librechat.ai) - Interfaz open source estilo ChatGPT con MCP, agentes y muchos proveedores de modelos.
@@ -212,6 +220,8 @@ Los mejores servidores MCP dan a un agente acceso a código, bases de datos, nav
 - [Raycast](https://www.raycast.com) - Lanzador que se amplía con un directorio de aplicaciones, comandos de IA y acciones basadas en MCP (`Freemium`).
 
 ## Navegador, computer use y sandboxes
+
+Herramientas que permiten a un agente de IA usar un navegador o ejecutar código de forma segura: bibliotecas de automatización como Playwright y Puppeteer, agentes de navegador como Browser Use y Stagehand, y sandboxes aislados para el código generado.
 
 - [Playwright](https://playwright.dev) - Librería de automatización de navegador de Microsoft, base de muchas tools de navegador y servidores MCP.
 - [Puppeteer](https://pptr.dev) - Librería de Node del equipo de Chrome para manejar Chromium, muy usada aún en scraping y agentes.
@@ -240,6 +250,8 @@ Los mejores servidores MCP dan a un agente acceso a código, bases de datos, nav
 
 ## APIs de datos, scraping y búsqueda
 
+APIs de búsqueda, scraping y datos que dan a los agentes información actualizada de la web: APIs de búsqueda web pensadas para LLMs, plataformas de scraping como Apify y APIs de datos SEO como DataForSEO.
+
 - [Apify](https://fluyeporlaweb.com/go/apify/?p=github-readme) - Plataforma y tienda de Actors de scraping y navegador que los agentes ejecutan vía API o MCP. *(afiliado)*
 - [DataForSEO](https://fluyeporlaweb.com/go/dataforseo/?p=github-readme) - API de pago por uso con datos de SERP, keywords, backlinks y visibilidad en LLMs que los agentes pueden consultar. *(afiliado)*
 - [Tavily](https://tavily.com) - API de búsqueda y extracción diseñada para agentes, con servidor MCP oficial.
@@ -256,6 +268,8 @@ Los mejores servidores MCP dan a un agente acceso a código, bases de datos, nav
 - [Parallel](https://parallel.ai) - API de búsqueda y extracción que convierte páginas web en datos estructurados para flujos con LLM (`Freemium`).
 
 ## Memoria, RAG y bases vectoriales
+
+Capas de memoria, frameworks RAG y bases de datos vectoriales que permiten a los agentes recordar a los usuarios y recuperar tus documentos, como Mem0, Zep, Chroma y Qdrant.
 
 - [Mem0](https://mem0.ai) - Capa de memoria para agentes de IA: extrae, guarda y recupera memorias a largo plazo de usuarios y agentes.
 - [Zep](https://www.getzep.com) - Memoria y grafo de conocimiento para agentes, con contexto temporal y SDK en Python y TypeScript.
@@ -279,6 +293,8 @@ Los mejores servidores MCP dan a un agente acceso a código, bases de datos, nav
 
 ## Observabilidad, evals y trazas
 
+Herramientas para trazar, evaluar y monitorizar agentes de IA y apps con LLM en producción, como LangSmith, Langfuse, Arize Phoenix y Braintrust.
+
 - [LangSmith](https://www.langchain.com/langsmith) - Plataforma de LangChain para trazar, evaluar y monitorizar agentes y apps de LLM.
 - [Langfuse](https://langfuse.com) - Plataforma de ingeniería de LLM open source: trazas, prompts, evals y métricas, autoalojada o en la nube.
 - [Arize Phoenix](https://phoenix.arize.com) - Herramienta open source de trazas, evaluación y playground para apps de LLM y agentes.
@@ -297,6 +313,8 @@ Los mejores servidores MCP dan a un agente acceso a código, bases de datos, nav
 - [Giskard](https://www.giskard.ai) - Biblioteca de pruebas que analiza aplicaciones con LLM en busca de vulnerabilidades, sesgos y regresiones antes del lanzamiento (`Open Source`).
 
 ## APIs de LLM, routers y runtimes
+
+APIs de modelos, routers y runtimes locales a los que llaman los agentes para generar respuestas y usar herramientas, incluidas las APIs de OpenAI, Anthropic, Gemini y xAI.
 
 - [OpenAI API](https://platform.openai.com/docs) - API oficial para GPT, razonamiento, computer use, voz y el Agents SDK.
 - [Anthropic API](https://docs.anthropic.com) - API oficial de Claude, con tool use, computer use, ficheros, conectores MCP y el Agent SDK.
@@ -328,6 +346,8 @@ Los mejores servidores MCP dan a un agente acceso a código, bases de datos, nav
 
 ## Flujos de trabajo y orquestación
 
+Plataformas de automatización de flujos y ejecución durable que encadenan pasos de agentes, reintentos e integraciones, como n8n, Make, Zapier y Temporal.
+
 - [n8n](https://n8n.io) - Automatización de workflows open source con nodos de IA, agentes y servidor MCP oficial. Autoalojado o en la nube.
 - [Make](https://www.make.com) - Plataforma de automatización visual que conecta apps y ejecuta pasos de IA y escenarios que disparan agentes.
 - [Zapier](https://zapier.com) - Plataforma de automatización con un catálogo enorme de apps y un servidor MCP que expone acciones a agentes.
@@ -344,6 +364,8 @@ Los mejores servidores MCP dan a un agente acceso a código, bases de datos, nav
 - [Gumloop](https://www.gumloop.com) - Constructor visual de automatizaciones para equipos que quieren encadenar pasos de IA con herramientas habituales (`Freemium`).
 
 ## Voz, habla y tiempo real
+
+APIs de voz a texto, texto a voz y tiempo real para construir agentes de voz, como la OpenAI Realtime API, Gemini Live, ElevenLabs y Deepgram.
 
 - [OpenAI Realtime API](https://platform.openai.com/docs/guides/realtime) - API oficial de OpenAI para agentes de voz a voz y multimodales de baja latencia.
 - [Gemini Live](https://ai.google.dev/gemini-api/docs/live) - API multimodal en vivo de Gemini para agentes de voz y vídeo en tiempo real.
@@ -362,6 +384,8 @@ Los mejores servidores MCP dan a un agente acceso a código, bases de datos, nav
 - [Daily](https://www.daily.co) - Infraestructura de vídeo y audio en tiempo real para añadir llamadas y salas de voz a aplicaciones (`Freemium`).
 
 ## Guardrails y seguridad
+
+Herramientas de guardrails y seguridad que validan las salidas de los agentes, bloquean la inyección de prompts y eliminan datos personales, como Guardrails AI, NeMo Guardrails, LLM Guard y Presidio.
 
 - [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Validadores open source y comerciales que estructuran y limitan las salidas de LLMs y agentes.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Toolkit open source de NVIDIA para añadir raíles programables alrededor de aplicaciones de LLM.
@@ -412,6 +436,8 @@ APIs y plataformas que los flujos de agentes usan para encontrar leads, enriquec
 
 ## Hecho por fluyeporlaweb
 
+Herramientas y Actors open source creados por fluyeporlaweb para generar leads, hacer scraping y trabajar SEO/AEO con agentes de IA.
+
 - [prospectforge](https://github.com/fluyeporlaweb/prospectforge) - Pipeline open source de leads B2B: descubre contactos, los cualifica contra tu ICP y redacta el primer mensaje. Por defecto va en dry-run y nunca envía correos.
 - [Apify — fluyeporlaweb actors](https://fluyeporlaweb.com/go/apify-fluyeporlaweb/?p=github-readme) - Actors abiertos que publicamos en Apify (empleo, RSS, BOE, licitaciones) que un agente puede ejecutar vía API o MCP de Apify. *(afiliado)*
 - [mcp-x-intelligence](https://github.com/fluyeporlaweb/mcp-x-intelligence) - Servidor MCP que permite a Claude, Cursor y Windsurf investigar X (Twitter) desde el editor.
@@ -446,6 +472,10 @@ Playwright, Browser Use y Browserbase cubren la automatización de navegador, mi
 ### ¿Qué herramientas para agentes de IA son útiles para marketing, SEO y prospección?
 
 Clay, Apollo.io, Hunter e Instantly cubren prospección y contacto, Ahrefs, Screaming Frog y AlsoAsked cubren SEO, y prospectforge es un pipeline open source de leads B2B de la sección Hecho por fluyeporlaweb.
+
+### ¿Cómo añado un servidor MCP a Claude Code o a Cursor?
+
+En Claude Code, ejecuta `claude mcp add <nombre> -- <comando>` para un servidor local (o `claude mcp add --transport http <nombre> <url>` para uno remoto) y compruébalo con `/mcp` dentro de Claude Code. En Cursor, añade el servidor a `.cursor/mcp.json` en tu proyecto o a `~/.cursor/mcp.json` para todos los proyectos, y actívalo en los ajustes de Cursor, en MCP. Elige servidores de la sección Mejores servidores MCP y revisa la documentación de cada uno para ver su comando de instalación exacto.
 
 ### ¿Cómo se eligen las entradas y cómo propongo una herramienta?
 
