@@ -188,7 +188,7 @@ The best MCP servers give an agent access to code, databases, browsers, search a
 - [AWS MCP Servers](https://github.com/awslabs/mcp) - Collection of MCP servers that connect agents to AWS services and infrastructure workflows (`Open Source`).
 - [Terraform MCP Server](https://github.com/hashicorp/terraform-mcp-server) - MCP server that lets agents work with Terraform configurations and infrastructure definitions (`Open Source`).
 - [Redis MCP](https://github.com/redis/mcp-redis) - MCP server that gives agents access to Redis for caching, keys and data operations (`Open Source`).
-- [Pipedream MCP](https://mcp.pipedream.com) - MCP interface to app integrations so agents can trigger actions across connected SaaS tools (`Freemium`).
+- [Pipedream MCP](https://pipedream.com/docs/connect/mcp) - MCP interface to app integrations so agents can trigger actions across connected SaaS tools (`Freemium`).
 - [Serena](https://github.com/oraios/serena) - MCP server that gives coding agents semantic awareness of a codebase through language servers (`Open Source`).
 - [Browser MCP](https://browsermcp.io) - MCP server that lets agents drive a real browser for clicking, filling forms and reading pages (`Open Source`).
 - [21st.dev Magic MCP](https://21st.dev/magic) - MCP server that supplies UI components and design snippets to coding agents on request (`Freemium`).
@@ -364,7 +364,7 @@ The best MCP servers give an agent access to code, databases, browsers, search a
 
 ## Guardrails and safety
 
-- [Guardrails AI](https://www.guardrailsai.com) - Open-source and commercial validators that structure and constrain LLM and agent outputs.
+- [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Open-source and commercial validators that structure and constrain LLM and agent outputs.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - NVIDIA's open-source toolkit for adding programmable rails around LLM applications.
 - [LLM Guard](https://github.com/protectai/llm-guard) - Open-source scanner for prompt injection, PII and toxic or sensitive content.
 - [Presidio](https://microsoft.github.io/presidio/) - Microsoft's open-source PII detection and anonymization, useful as an agent pre/post filter.

@@ -187,7 +187,7 @@ Los mejores servidores MCP dan a un agente acceso a código, bases de datos, nav
 - [AWS MCP Servers](https://github.com/awslabs/mcp) - Colección de servidores MCP que conectan agentes con servicios de AWS y flujos de infraestructura (`Open Source`).
 - [Terraform MCP Server](https://github.com/hashicorp/terraform-mcp-server) - Servidor MCP que permite a los agentes trabajar con configuraciones de Terraform y definiciones de infraestructura (`Open Source`).
 - [Redis MCP](https://github.com/redis/mcp-redis) - Servidor MCP que da a los agentes acceso a Redis para caché, claves y operaciones de datos (`Open Source`).
-- [Pipedream MCP](https://mcp.pipedream.com) - Interfaz MCP para integraciones de aplicaciones, de modo que los agentes puedan disparar acciones en herramientas SaaS conectadas (`Freemium`).
+- [Pipedream MCP](https://pipedream.com/docs/connect/mcp) - Interfaz MCP para integraciones de aplicaciones, de modo que los agentes puedan disparar acciones en herramientas SaaS conectadas (`Freemium`).
 - [Serena](https://github.com/oraios/serena) - Servidor MCP que aporta a los agentes de código comprensión semántica de un codebase mediante servidores de lenguaje (`Open Source`).
 - [Browser MCP](https://browsermcp.io) - Servidor MCP que permite a los agentes manejar un navegador real para hacer clics, rellenar formularios y leer páginas (`Open Source`).
 - [21st.dev Magic MCP](https://21st.dev/magic) - Servidor MCP que aporta componentes de interfaz y fragmentos de diseño a los agentes de código cuando los piden (`Freemium`).
@@ -363,7 +363,7 @@ Los mejores servidores MCP dan a un agente acceso a código, bases de datos, nav
 
 ## Guardrails y seguridad
 
-- [Guardrails AI](https://www.guardrailsai.com) - Validadores open source y comerciales que estructuran y limitan las salidas de LLMs y agentes.
+- [Guardrails AI](https://github.com/guardrails-ai/guardrails) - Validadores open source y comerciales que estructuran y limitan las salidas de LLMs y agentes.
 - [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Toolkit open source de NVIDIA para añadir raíles programables alrededor de aplicaciones de LLM.
 - [LLM Guard](https://github.com/protectai/llm-guard) - Escáner open source para inyección de prompts, datos personales y contenido tóxico o sensible.
 - [Presidio](https://microsoft.github.io/presidio/) - Detección y anonimización de datos personales open source de Microsoft, útil como filtro previo o posterior de un agente.
